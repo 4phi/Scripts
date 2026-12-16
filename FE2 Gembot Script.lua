@@ -487,12 +487,12 @@ FunSection:NewToggle("Elevator Jork Troll", "just read the title bro 😭", func
         stopJorking()
     end
 end)
-local CREATOR_TAG = "rokfx on discord"
+local CREATOR_TAG = "pllot on discord"
 local GITHUB_LINK = "https://github.com/4phi"
 CreditsSection:NewLabel("Creator: " .. CREATOR_TAG)
 CreditsSection:NewButton("Copy Discord Tag", "Copies creator name to clipboard", function()
     if setclipboard then
-        setclipboard("rokfx")
+        setclipboard("pllot")
     end
 end)
 CreditsSection:NewLabel("Github: " .. GITHUB_LINK)
